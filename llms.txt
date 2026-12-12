@@ -1,0 +1,50 @@
+# Amarjeet Sharma — Full Stack Developer in New Delhi
+
+> Amarjeet Sharma is a Full Stack Developer based in New Delhi, India, with 1.6 years of professional experience. He builds production web applications with the MERN stack and Next.js, in-house CRM and HRMS platforms, LLM integrations and n8n automation workflows. He works full-time at Elite Virtual Employee and is open to full-time, freelance and remote work.
+
+## Key facts
+
+- Name: Amarjeet Sharma
+- Role: Full Stack Developer (MERN stack, Next.js)
+- Location: New Delhi, India (serves Delhi NCR, India and remote worldwide)
+- Experience: 1.6 years; 15+ projects built; 5+ websites in production
+- Current role: Full Stack Developer at Elite Virtual Employee (full-time, since January 2026)
+- Previous: Freelance Full Stack Developer (2025–2026)
+- Education: B.A., University of Delhi; Certified Full Stack Developer (MadridSoftware Training Institute); Diploma in Automotive Engineering; Docker Essentials (Simplilearn)
+- Languages: English, Hindi
+- Availability: Open to full-time, freelance and remote Full Stack Developer roles
+
+## Skills
+
+- Frontend: React.js, Next.js (App Router), TypeScript, Redux Toolkit, Tailwind CSS, GSAP
+- Backend: Node.js, Express.js, REST API design, Prisma, Python (Django basics), JWT, cron jobs
+- Databases: MongoDB, Mongoose, PostgreSQL, Supabase, Neon, Firebase
+- DevOps: Docker, Vercel, Render, Coolify, DNS and SSL setup, Git, GitHub
+- Auth and monitoring: NextAuth, Clerk, role-based access control, Sentry, Microsoft Clarity, GTM
+- AI and automation: LLM integration, AI APIs, prompt engineering, Vapi voice AI, Twilio, n8n, Razorpay, Electron
+- Currently learning: Deep Learning, PyTorch, Computer Vision, ROS
+
+## Services
+
+- Full stack web application development (Next.js, React, Node.js, MongoDB, PostgreSQL, Supabase)
+- Custom CRM and HRMS development
+- LLM and AI integration
+- Business websites with technical SEO, analytics and deployment
+- Workflow automation with n8n
+
+## Projects
+
+- [Team Sathi](https://team-sathi.onrender.com/): Multi-tenant workforce HRMS built single-handedly — full backend, design and most of the frontend. Role-based access, attendance and leaves, Electron desktop agent, Razorpay billing. In testing.
+- [Lead CRM — Elite Virtual Employee](https://lead-flow-orcin-ten.vercel.app/login): In-house Next.js CRM replacing a third-party tool — leads, deals, tasks, audit logs, role dashboards. In development.
+- [Elite Virtual Employee](https://elitevirtualemployee.com/): Company website built and maintained — dynamic SEO, lead capture APIs, monitoring.
+- [Interiomate](https://www.interiomate.com/): Interior design website shipped end to end with technical SEO, Vapi voice AI and Sentry/GTM/Clarity.
+- [Pal Engineering](https://crane-website-woad.vercel.app/): Crane services website with Next.js, Clerk auth and per-page SEO.
+- [Real Estate Platform](https://real-estate-eta-snowy.vercel.app/): Property listings with admin/user roles, NextAuth and email notifications.
+- [YouTube Backend](https://github.com/AmarJeetSharma6802/You-tube-backend-Clone): REST API with JWT, refresh tokens, aggregation pipelines and Cloudinary.
+
+## Contact
+
+- Website: https://portfolio-beta-dusky-34.vercel.app/
+- Email: amarsharma6802@gmail.com
+- LinkedIn: https://www.linkedin.com/in/amarjeet-sharma-full-stack/
+- GitHub: https://github.com/AmarJeetSharma6802
